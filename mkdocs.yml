@@ -1,0 +1,4 @@
+site_name: Тайна Вселенной «Союзмультфильм»
+docs_dir: docs
+theme:
+  name: readthedocs
